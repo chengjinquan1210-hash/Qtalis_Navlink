@@ -1,26 +1,16 @@
 {
-  "version": "1.2.10",
-  "releasedAt": "2026-09-22",
-  "packageUrl": "https://github.com/chengjinquan1210-hash/Qtalis_Navlink/releases/download/v1.2.10/QtalisNavLink-v1.2.10-win-x64.zip",
-  "packageFallbackUrl": "https://cdn.shopify.com/s/files/1/0947/5430/8400/files/QtalisNavLink-v1.2.10-win-x64.zip",
+  "version": "1.3.0",
+  "releasedAt": "2026-12-10",
+  "packageUrl": "https://github.com/chengjinquan1210-hash/Qtalis_Navlink/releases/download/v1.3.0/QtalisNavLink-v1.3.0-win-x64.zip",
   "downloadUrl": "https://www.qtalisgnss.com/pages/resource-hub",
-  "sha256": "447fdf9e0c194e9bf03ff6fe82fe5209a45a5f6455abb762e542571a7f5cc44d",
+  "sha256": "c8a569e68d089e171e425cff8f78ed136c2ae22440a5e9f7ccf1d54670315649",
   "mandatory": false,
   "notes": [
-    "Redesigned sidebar with compact port throughput, receiver information, and current position sections.",
-    "Added dual-device receiver comparison and collapsible secondary-device details.",
-    "Clarified receiver-side Input and Output rates and saved byte totals.",
-    "Shortened firmware and serial number display with full-value tooltips.",
-    "Enabled automatic reconnect globally and removed redundant connection labels.",
-    "Raw recording now saves BIN files without JSON sidecars.",
-    "Improved command/reply visibility and dual-device terminal clearing.",
-    "Made sidebar receiver and position values selectable and copyable.",
-    "Added spacing between dual-device sidebar values and the scrollbar.",
-    "Added GGA/GNS differential age in seconds for both devices, clearing unavailable or stale values.",
-    "Added a leading command-line boundary to terminated manual ASCII commands on both serial and TCP devices; preserved raw and HEX modes.",
-    "Command preview now uses the submitted text snapshot rather than reading the input box after transmission.",
-    "Satellite signals now prioritize the GGA satellites-used count independently of constellation and signal filters, falling back to signal usage flags when GGA is unavailable.",
-    "POSTDATA no longer sends UNLOGALL, preserving existing receiver log outputs."
+    "Added built-in BIN firmware upgrading with Qtalis sign-in and automatic reconnection.",
+    "Added a searchable OEM command tree with direct manual links.",
+    "Reorganized navigation and simplified key pages.",
+    "Added antenna quality scores and improved OpenStreetMap loading.",
+    "Improved mixed binary/GGA recording and connection stability."
   ],
-  "packageSizeBytes": 7967041
+  "packageSizeBytes": 9834989
 }
