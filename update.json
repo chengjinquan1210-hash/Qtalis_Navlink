@@ -1,16 +1,15 @@
 {
-  "version": "1.3.0",
-  "releasedAt": "2026-12-10",
-  "packageUrl": "https://github.com/chengjinquan1210-hash/Qtalis_Navlink/releases/download/v1.3.0/QtalisNavLink-v1.3.0-win-x64.zip",
+  "version": "1.4.0",
+  "releasedAt": "2026-12-14",
+  "packageUrl": "https://github.com/chengjinquan1210-hash/Qtalis_Navlink/releases/download/v1.4.0/QtalisNavLink-v1.4.0-win-x64.zip",
   "downloadUrl": "https://www.qtalisgnss.com/pages/resource-hub",
-  "sha256": "c8a569e68d089e171e425cff8f78ed136c2ae22440a5e9f7ccf1d54670315649",
+  "sha256": "364af4782ab3ac96944d5226da173ee9a46d4455e9d28b48de15f7af67a6269b",
   "mandatory": false,
   "notes": [
-    "Added built-in BIN firmware upgrading with Qtalis sign-in and automatic reconnection.",
-    "Added a searchable OEM command tree with direct manual links.",
-    "Reorganized navigation and simplified key pages.",
-    "Added antenna quality scores and improved OpenStreetMap loading.",
-    "Improved mixed binary/GGA recording and connection stability."
+    "Compact Quick commands and NMEA controls leave more room for terminal output.",
+    "Improved position evaluation, command search and configuration previews.",
+    "Updated Resource Center and corrected the NMEAV41 command.",
+    "Leaving the Satellite signals page now stops both M925B and SYSRTS."
   ],
-  "packageSizeBytes": 9834989
+  "packageSizeBytes": 9769815
 }
